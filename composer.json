@@ -1,0 +1,18 @@
+{
+    "name": "stym6/week8",
+    "autoload": {
+        "psr-4": {
+            "Stym6\\Week8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "stym637",
+            "email": "stym637@gmail.com"
+        }
+    ],
+    "require": {
+        "illuminate/view": "^12.44",
+        "illuminate/filesystem": "^12.44"
+    }
+}
